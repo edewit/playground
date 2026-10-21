@@ -19,7 +19,6 @@
 <!--        <module>fips</module>-->
         <module>gh</module>
         <module>kc-ext/cache-statistics</module>
-        <module>kc-ext/theme-preview</module>
         <module>kc-ext/spiffe-authenticator</module>
         <module>kc-ext/test-extension</module>
         <module>kc-tools/logs</module>
